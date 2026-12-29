@@ -1,0 +1,214 @@
+== One Person[] array, different displayInfo() ==
+[1] Sanzhar Bekov, age 28
+    patient, CARD-001, diagnosis: Knee injury, to pay: 5000.00 KZT
+[2] Olga Smirnova, age 61
+    patient, CARD-002, diagnosis: Hypertension, to pay: 8400.00 KZT
+[3] Madina Zhaksybek, age 19
+    patient, CARD-003, diagnosis: Skin allergy, to pay: 0.00 KZT
+[4] Yerlan Tulegenov, age 50
+    doctor, DOC-004, specialization: Traumatology, salary: 720000.00 KZT
+[5] Irina Volkova, age 44
+    doctor, DOC-005, specialization: General Medicine, salary: 540000.00 KZT
+[6] Askar Nurlanov, age 35
+    doctor, DOC-006, specialization: Dermatology, salary: 495000.00 KZT
+
+== toString() ==
+Patient #1 Sanzhar Bekov (28), diagnosis: Knee injury, balance: 5000.0
+Doctor #4 Yerlan Tulegenov (50), specialization: Traumatology, salary: 720000.0
+
+== The appointment refers to the same doctor object ==
+before: 18.01.2027 at 12:30, room 7: Olga Smirnova -> Dr. Irina Volkova - General Medicine (DOC-005)
+after:  18.01.2027 at 12:30, room 7: Olga Smirnova -> Dr. Irina Volkova - Cardiology (DOC-005)
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [OK] Charge added.
+Balance: 7000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [OK] Payment accepted.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [ERROR] Rejected: enter a positive number not greater than the balance.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [ERROR] Rejected: enter a positive number.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [ERROR] Rejected: enter a positive number.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [ERROR] Rejected: enter a positive number.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: Amount: [ERROR] Rejected: enter a positive number.
+Balance: 4000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Person ID: [ERROR] No person with this ID.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Person ID: [5] Irina Volkova, age 44
+    doctor, DOC-005, specialization: Cardiology, salary: 540000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Patient ID: [ERROR] No patient with this ID.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> [ERROR] There is no such option. Enter a number from 0 to 8.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> [ERROR] There is no such option. Enter a number from 0 to 8.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> [ERROR] There is no such option. Enter a number from 0 to 8.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Doctor ID: New specialization: [OK] Updated: Doctor #4 Yerlan Tulegenov (50), specialization: Sports Medicine, salary: 720000.0
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> Doctor ID: New specialization: [ERROR] Specialization must not be blank.
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> [1] Sanzhar Bekov, age 28
+    patient, CARD-001, diagnosis: Knee injury, to pay: 4000.00 KZT
+[2] Olga Smirnova, age 61
+    patient, CARD-002, diagnosis: Hypertension, to pay: 8400.00 KZT
+[3] Madina Zhaksybek, age 19
+    patient, CARD-003, diagnosis: Skin allergy, to pay: 0.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> [4] Yerlan Tulegenov, age 50
+    doctor, DOC-004, specialization: Sports Medicine, salary: 720000.00 KZT
+[5] Irina Volkova, age 44
+    doctor, DOC-005, specialization: Cardiology, salary: 540000.00 KZT
+[6] Askar Nurlanov, age 35
+    doctor, DOC-006, specialization: Dermatology, salary: 495000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> ## Surgery (1 of 2 places)
+[4] Yerlan Tulegenov, age 50
+    doctor, DOC-004, specialization: Sports Medicine, salary: 720000.00 KZT
+## Outpatient Clinic (2 of 3 places)
+[5] Irina Volkova, age 44
+    doctor, DOC-005, specialization: Cardiology, salary: 540000.00 KZT
+[6] Askar Nurlanov, age 35
+    doctor, DOC-006, specialization: Dermatology, salary: 495000.00 KZT
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> * 18.01.2027 at 10:00, room 12A
+    Patient: Sanzhar Bekov, CARD-001, diagnosis: Knee injury
+    Doctor:  Dr. Yerlan Tulegenov - Sports Medicine (DOC-004)
+* 18.01.2027 at 12:30, room 7
+    Patient: Olga Smirnova, CARD-002, diagnosis: Hypertension
+    Doctor:  Dr. Irina Volkova - Cardiology (DOC-005)
+* 20.01.2027 at 16:45, room 21
+    Patient: Madina Zhaksybek, CARD-003, diagnosis: Skin allergy
+    Doctor:  Dr. Askar Nurlanov - Dermatology (DOC-006)
+
+---------------- MENU ----------------
+ 1. All patients       5. Find by ID
+ 2. All doctors        6. Add a charge
+ 3. Departments        7. Pay a bill
+ 4. Appointments       8. Change a doctor's specialization
+ 0. Exit
+> The program is closed.

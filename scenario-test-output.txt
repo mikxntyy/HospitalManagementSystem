@@ -1,0 +1,42 @@
+1. Unique IDs
+   [ok] next ID after 1: expected 2, got 2
+   [ok] next ID after 2: expected 3, got 3
+   [ok] next ID after 3: expected 4, got 4
+2. Invalid constructor input
+   [ok] name: expected Unknown, got Unknown
+   [ok] age: expected 0, got 0
+   [ok] diagnosis: expected Not assigned, got Not assigned
+   [ok] balance: expected 0.0, got 0.0
+   [ok] specialization: expected Not assigned, got Not assigned
+   [ok] salary: expected 0.0, got 0.0
+3. Invalid setter input
+   [ok] setName(null): expected false, got false
+   [ok] setAge(121): expected false, got false
+   [ok] setSalary(Infinity): expected false, got false
+   [ok] setSpecialization(blank): expected false, got false
+   [ok] state is the same: expected Irina 44 900.0 Therapy, got Irina 44 900.0 Therapy
+4. Balance
+   [ok] 5000 + charge 2000: expected 7000.0, got 7000.0
+   [ok] 7000 - payment 3000: expected 4000.0, got 4000.0
+   [ok] payment 5000 from 4000: expected false, got false
+   [ok] charge 0.0: expected false, got false
+   [ok] payment 0.0: expected false, got false
+   [ok] charge -1.0: expected false, got false
+   [ok] payment -1.0: expected false, got false
+   [ok] charge NaN: expected false, got false
+   [ok] payment NaN: expected false, got false
+   [ok] charge Infinity: expected false, got false
+   [ok] payment Infinity: expected false, got false
+   [ok] balance after rejections: expected 4000.0, got 4000.0
+   [ok] charge makes balance infinite: expected false, got false
+5. Relationships
+   [ok] add a doctor: expected true, got true
+   [ok] add the same doctor again: expected false, got false
+   [ok] add to a full department: expected false, got false
+   [ok] same doctor object: expected true, got true
+   [ok] new specialization and default room: expected 18.01.2027 at 10:00, room Not assigned: Sanzhar -> Dr. Irina - Cardiology (DOC-007), got 18.01.2027 at 10:00, room Not assigned: Sanzhar -> Dr. Irina - Cardiology (DOC-007)
+6. Search
+   [ok] find patient: expected true, got true
+   [ok] doctor ID is not a patient: expected true, got true
+   [ok] unknown ID: expected true, got true
+Passed 35 of 35
